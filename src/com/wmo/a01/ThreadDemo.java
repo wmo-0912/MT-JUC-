@@ -9,6 +9,9 @@ public class ThreadDemo {
         t1.setName("t1");
         t2.setName("t2");
 
+
+//        t1.run();
+//        t2.run();
         t1.start();
         t2.start();
     }
