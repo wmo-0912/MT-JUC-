@@ -2,9 +2,17 @@ package com.wmo.a01;
 
 
 public class ThreadDemo {
-    public static void main(String[] args) {
-        MyThread t1 = new MyThread("t1");
-        MyThread t2 = new MyThread("t2");
+    public static void main(String[] args) throws InterruptedException {
+        MyThread t1 = new MyThread("1");
+
+
+        t1.start();
+//        t1.join();
+
+        for (int i = 0; i < 100; i++) {
+            System.out.println("main thread");
+        }
+//        MyThread t2 = new MyThread("2");
 
 
 //        t1.setName("t1");
@@ -13,7 +21,7 @@ public class ThreadDemo {
 
 //        t1.run();
 //        t2.run();
-        t1.start();
-        t2.start();
+
+//        t2.start();
     }
 }
